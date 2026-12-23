@@ -1,0 +1,111 @@
+:root {
+  --ink:#1e352e; --green:#174d3d; --leaf:#336350; --muted:#637269;
+  --paper:#f6f5ee; --line:#dedfd4; --accent:#eec364;
+  color:var(--ink); background:var(--paper);
+  font:16px/1.6 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+* {box-sizing:border-box}
+body,h1,h2,p {margin:0}
+a {color:var(--leaf); text-underline-offset:.22em}
+a:hover {color:#072c23}
+button,input,select,textarea {font:inherit;color:inherit}
+button,select,summary {cursor:pointer}
+button {padding:5px 8px;border:none;border-radius:6px;background:none;font-size:14px;color:var(--green);font-weight:600}
+button:hover:not(:disabled) {background:#eef1e9}
+button:disabled {opacity:.48;cursor:default}
+:focus-visible {outline:3px solid #af671d;outline-offset:2px}
+header {border-bottom:1px solid var(--line);background:#fffef9}
+main,footer,.bar {width:min(1180px,92%);margin:auto}
+.bar,nav,.brand,.heading,.actions,footer,.search,.tabs {display:flex;align-items:center;gap:12px}
+.bar,footer,.heading {justify-content:space-between}
+.bar {height:84px}
+.brand {font-size:19px;letter-spacing:.04em;line-height:1.4;font-weight:700;color:var(--ink)}
+.brand small {display:block;font-size:12px;color:var(--leaf);letter-spacing:.13em;text-transform:uppercase;font-weight:600}
+.brand,nav a,aside a,#markdown {text-decoration:none}
+nav {gap:26px;font-size:14px;font-weight:600}
+nav a:last-child {border:1px solid #c1cec3;padding:6px 16px;border-radius:30px}
+main {display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(28px,4vw,62px);align-items:start;padding:32px 0 48px}
+aside {position:sticky;top:18px}
+aside .heading {margin:0 0 14px}
+#count,#status,.privacy,footer,#markdown {font-size:13px;color:var(--muted)}
+h2 {font-size:17px;letter-spacing:.02em}
+#toggle {display:none}
+.search,select,textarea {width:100%;border:1px solid #d7dcd2;background:#fffefa;border-radius:9px;font-size:14px}
+.search,select {padding:10px 13px;margin-bottom:10px}
+.search {color:var(--leaf);gap:9px}
+.search:focus-within {outline:2px solid var(--leaf)}
+input {width:100%;outline:none!important;border:none;background:none;padding:0;min-width:0}
+input::placeholder,textarea::placeholder {color:#727f77;opacity:1}
+select {height:43px}
+#index {margin-top:7px;display:grid;gap:5px}
+#index a {display:block;position:relative;padding:11px 16px 13px;border-radius:11px;line-height:1.45;color:var(--ink);font-size:15px;font-weight:600}
+#index a:hover {background:#e9ebe1}
+#index small {display:block;color:var(--muted);font-size:12px;margin-bottom:4px;font-weight:500}
+#index a[aria-current] {color:white;background:var(--green);padding-right:25px}
+#index a[aria-current] small {color:#f3d690}
+#index a[aria-current]::before {content:"";position:absolute;right:16px;top:0;background:var(--accent);width:12px;height:21px;clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%)}
+#noMatch {font-size:14px;padding-top:15px}
+article {background:#fff;border:1px solid var(--line);padding:clamp(24px,3.2vw,44px);border-radius:18px;box-shadow:0 5px 22px #25382405}
+#section {font-size:13px;color:var(--green);font-weight:700;letter-spacing:.06em}
+#section::before {content:"";display:inline-block;width:22px;height:3px;vertical-align:middle;margin-right:10px;background:var(--accent)}
+#markdown:hover {text-decoration:underline}
+h1 {font-family:"Source Han Serif SC","Songti SC","STSong","SimSun",serif;font-size:clamp(26px,2.5vw,35px);line-height:1.45;letter-spacing:.015em;margin:12px 0 8px}
+#summary {color:#53665c;font-size:15px;line-height:1.8}
+.tabs {gap:24px;border-bottom:1px solid var(--line);margin:12px 0 19px}
+.tabs button {border-radius:0;position:relative;padding:12px 3px;color:var(--muted);font-size:15px}
+.tabs button[aria-pressed=true] {color:var(--green)}
+.tabs button[aria-pressed=true]::after {content:"";height:3px;position:absolute;bottom:-1px;left:0;right:0;background:var(--green)}
+.actions {gap:8px}
+#example {background:#f8efda;color:#754f17;padding-inline:12px}
+#fields {display:grid;gap:12px;margin:14px 0 24px}
+#fields label {display:grid;align-items:baseline;gap:12px;grid-template-columns:6em minmax(0,1fr);font-weight:600;font-size:14px}
+textarea {display:block;line-height:1.75;resize:vertical;padding:10px 14px;font-weight:400;min-height:72px}
+textarea:focus {border-color:var(--leaf)}
+#copy {color:white;background:var(--green);padding:9px 20px;border-radius:8px;font-size:15px}
+#copy:hover {background:#226149}
+.info {margin:4px 0 9px;gap:4px}
+#save {font-weight:500;font-size:13px;white-space:nowrap}
+#result {height:315px;background:#f7f9f5;font-size:15px;line-height:1.9;padding:18px 20px;margin-bottom:22px;border-color:#dbe4db}
+details {padding:14px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.85}
+summary {color:var(--green);font-weight:600;font-size:15px}
+ul {margin:8px 0 0;padding-left:1.5em}
+li::marker {color:#9d6b20}
+#source {margin-top:8px;overflow-wrap:anywhere}
+.privacy {margin-top:12px}
+footer {padding:22px 0 32px;border-top:1px solid var(--line);flex-wrap:wrap}
+@media (min-width:761px) and (max-width:1000px) {
+  main {grid-template-columns:230px minmax(0,1fr);gap:22px}
+  #fields label {grid-template-columns:1fr;gap:4px}
+}
+@media (max-height:800px) {aside {position:static}}
+@media (max-width:760px) {
+  main {display:block;padding:8px 0 18px}
+  .bar {height:70px}
+  .brand {font-size:16px;gap:8px}
+  .brand small {font-size:10px}
+  .brand img {width:34px;height:34px}
+  nav {gap:10px;font-size:13px}
+  nav a:last-child {padding:4px 9px}
+  aside {position:static}
+  aside .heading {justify-content:flex-start;margin:5px 0 12px}
+  #toggle {display:block;margin-left:auto}
+  #filters:not(.open) {display:none}
+  #filters {margin-bottom:14px}
+  article {padding:20px 16px;border-radius:14px}
+  h1 {font-size:24px;line-height:1.4}
+  h2 {font-size:16px}
+  .heading {gap:6px}
+  #summary {font-size:14px}
+  #fields label {grid-template-columns:minmax(0,1fr);gap:5px}
+  #fields {margin-top:10px}
+  #result {padding:12px}
+  input,textarea,select {font-size:16px}
+  .actions {gap:2px}
+  #example,#clear {padding-inline:7px}
+  #status,#save,#markdown,#section {font-size:12px}
+  footer {font-size:12px}
+}
+@media (max-width:370px) {
+  nav a:first-child {display:none}
+  #copy {padding:7px 10px}
+}
