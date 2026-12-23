@@ -2,9 +2,13 @@
 
 # Growth Prompts · 自我精进提示词库
 
+[![Tests](https://github.com/jinxiu0705g/growth-prompts/actions/workflows/tests.yml/badge.svg)](https://github.com/jinxiu0705g/growth-prompts/actions/workflows/tests.yml)
+
 学到一个新概念后，怎么知道自己真的懂了？论文读完了，怎么判断一个想法值不值得做？这份中文提示词库从具体问题出发，每篇都附有**可填写模板、输入示例、检查方法和原文**。
 
 **[打开在线提示词库 ↗](https://jinxiu0705g.github.io/growth-prompts/)**　·　[每日学习记录](examples/learning-log.md)　·　[如何贡献](CONTRIBUTING.md)　·　[CC BY-NC-SA 4.0](LICENSE)
+
+[![学术论证检查示意，从主张回到证据](examples/walkthrough.gif)](https://jinxiu0705g.github.io/growth-prompts/#evidence-audit)
 
 ## 选一件今天要做的事
 
@@ -56,7 +60,7 @@ node --test
 
 ## 来源与许可
 
-原始提示词整理自个人笔记，保留原有措辞，统一排版。对应的改写、示例和检查方法单独列出。第一篇中关于 Lauren 的称呼沿用笔记，尚未核实这份七条清单是否由本人逐条发布。每篇末尾有具体来源说明。
+原始提示词整理自个人笔记，统一排版并省略无法核实的个人署名。对应的改写、示例和检查方法单独列出。每篇末尾有具体来源说明。
 
 © 2026 [Gao Jinxiu](https://github.com/jinxiu0705g) 及贡献者。本库中有权授权的原创内容按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 分享。转载时请署名、链接原作和许可，并标明修改。许可仅涵盖非商业性使用，公开分享改编版须采用相同或兼容的许可。外部链接指向的作品保留原有权利。详见[许可全文](LICENSE)。
 
